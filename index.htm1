@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameZone - موقع الألعاب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🎮 GameZone</h1>
+  <p>أفضل موقع لألعاب اونلاين ومراجعات الألعاب</p>
+</header>
+
+<nav>
+  <a href="#">الرئيسية</a>
+  <a href="#">ألعاب</a>
+  <a href="#">أخبار</a>
+  <a href="#">اتصل بنا</a>
+</nav>
+
+<section class="hero">
+  <h2>🔥 اكتشف أفضل الألعاب الآن</h2>
+  <p>ألعاب جديدة - مراجعات - أخبار الألعاب</p>
+</section>
+
+<section class="games">
+
+  <div class="card">
+    <h3>🎯 فورتنايت</h3>
+    <p>لعبة باتل رويال مشهورة عالمياً.</p>
+    <button>لعب</button>
+  </div>
+
+  <div class="card">
+    <h3>⚽ فيفا</h3>
+    <p>أفضل لعبة كرة قدم واقعية.</p>
+    <button>لعب</button>
+  </div>
+
+  <div class="card">
+    <h3>🔫 كول أوف ديوتي</h3>
+    <p>أكشن وقتال أونلاين.</p>
+    <button>لعب</button>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 GameZone - جميع الحقوق محفوظة</p>
+</footer>
+
+</body>
+</html>
